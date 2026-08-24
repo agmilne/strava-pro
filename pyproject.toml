@@ -1,0 +1,26 @@
+[project]
+name = "strava-pro"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "agmilne", email = "amberlygwen@mail.com" }
+]
+requires-python = ">=3.12"
+dependencies = [
+    "ipykernel>=7.3.0",
+    "jupyter>=1.1.1",
+    "matplotlib>=3.11.1",
+    "numpy>=2.5.2",
+    "pandas>=3.0.5",
+    "plotly>=6.9.0",
+    "scikit-learn>=1.9.0",
+    "scipy>=1.18.1",
+]
+
+[project.scripts]
+strava-pro = "strava_pro:main"
+
+[build-system]
+requires = ["uv_build>=0.12.5,<0.13.0"]
+build-backend = "uv_build"
